@@ -1,6 +1,0 @@
-pactl load-module module-null-sink sink_name=GameAudio sink_properties=device.description="Discord"
-pactl load-module module-null-sink sink_name=GameAudio sink_properties=device.description="Game_Audio"
-pactl load-module module-null-sink sink_name=browser sink_properties=device.description="browser"
-pactl load-module module-null-sink sink_name=All_inputs sink_properties=device.description="All_inputs"
-pactl load-module module-null-sink sink_name=music sink_properties=device.description="music"
-pactl load-module module-null-sink sink_name=Steam sink_properties=device.description="Steam"
