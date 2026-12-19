@@ -1,0 +1,94 @@
+<!DOCTYPE patchbay>
+<patchbay name="qpwgraph" version="1.0.5">
+ <items>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="All_inputs" port="All_inputs:monitor_FR"/>
+   <input node="CORSAIR HS80 MAX WIRELESS Gaming Receiver Analog Stereo" port="CORSAIR HS80 MAX WIRELESS Gamin:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Firefox-2" port="Firefox:output_FL"/>
+   <input node="browser" port="browser:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Firefox" port="Firefox:output_FR"/>
+   <input node="browser" port="browser:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Firefox" port="Firefox:output_FL"/>
+   <input node="browser" port="browser:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="browser" port="browser:monitor_FR"/>
+   <input node="All_inputs" port="All_inputs:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Firefox-3" port="Firefox:output_FL"/>
+   <input node="browser" port="browser:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Discord" port="Discord:monitor_FL"/>
+   <input node="All_inputs" port="All_inputs:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Game_Audio" port="Game_Audio:monitor_FR"/>
+   <input node="All_inputs" port="All_inputs:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Firefox-1" port="Firefox:output_FR"/>
+   <input node="browser" port="browser:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Firefox-2" port="Firefox:output_FR"/>
+   <input node="browser" port="browser:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="music" port="music:monitor_FR"/>
+   <input node="All_inputs" port="All_inputs:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Steam" port="Steam:monitor_FL"/>
+   <input node="All_inputs" port="All_inputs:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="music" port="music:monitor_FL"/>
+   <input node="All_inputs" port="All_inputs:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="browser" port="browser:monitor_FL"/>
+   <input node="All_inputs" port="All_inputs:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Game_Audio" port="Game_Audio:monitor_FL"/>
+   <input node="All_inputs" port="All_inputs:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Firefox-1" port="Firefox:output_FL"/>
+   <input node="browser" port="browser:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Discord" port="Discord:monitor_FR"/>
+   <input node="All_inputs" port="All_inputs:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="vesktop-2" port="vesktop:output_FR"/>
+   <input node="Discord" port="Discord:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="All_inputs" port="All_inputs:monitor_FL"/>
+   <input node="CORSAIR HS80 MAX WIRELESS Gaming Receiver Analog Stereo" port="CORSAIR HS80 MAX WIRELESS Gamin:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="vesktop-2" port="vesktop:output_FL"/>
+   <input node="Discord" port="Discord:playback_FL"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Steam" port="Steam:monitor_FR"/>
+   <input node="All_inputs" port="All_inputs:playback_FR"/>
+  </item>
+  <item node-type="pipewire" port-type="pipewire-audio">
+   <output node="Firefox-3" port="Firefox:output_FR"/>
+   <input node="browser" port="browser:playback_FR"/>
+  </item>
+ </items>
+</patchbay>
+
